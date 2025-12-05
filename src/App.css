@@ -1,0 +1,12 @@
+/*A buttonok legyenek középen vertikálisan és horizontálisan is!*/
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  
+}
+button {
+  background-color: blue;
+}
